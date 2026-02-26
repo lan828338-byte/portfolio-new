@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ran | Designer Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ran Suzuki | デザイナーのポートフォリオ">
+  <link rel="stylesheet" href="style.css">
+  <!-- ここでGoogle Fontsを読み込みます -->
+   <link href="https://fonts.googleapis.com/css2?family=Petemoss&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ヘッダー -->
+   <header>
+    <!-- ロゴ -->
+     <!-- PC用ナビゲーション -->
+     
+     <nav id="nav-pc">
+      <div class="nav-box">
+        <h1 class="logo">
+    <a href="index.html" id="logo">
+      <span class="text-small">web designer</span>
+      <span class="text-medium">
+      Ran Suzuki
+      </span>
+     </a>
+        </h1>
+        <ul class="pc-nav">
+        <li class="pc-nav">
+          <a href="index.html#service">SERVICE</a>
+        </li>
+        <li class="pc-nav">
+          <a href="about.html">ABOUT</a>
+        </li>
+        <li class="pc-nav">
+          <a href="works.html">Works</a>
+        </li>
+        <li class="pc-nav">
+          <a href="contact.html">CONTACT</a>
+        </li> 
+      </ul>
+      
+      </div>
+     </nav> 
+   </header>
+   <!-- 　スマホ用メニューボタン -->
+ <button id="menu-sp" onclick="document.getElementById('nav-sp').style.display='block'">
+  <img src="images/Hamburger.jpg" alt="ナビゲーションを開く">
+  
+ </button>
+<!-- スマホ用ナビゲーション -->
+<div id="nav-sp">
+  <button id="close" onclick="document.getElementById('nav-sp').style.display='none'">
+    <img src="images/button-close.png" alt="ナビゲーションを閉じる">
+  </button>
+
+  <nav>
+    <ul>
+      <li><a class="menu" href="index.html" onclick="document.getElementById('nav-sp').style.display='none'">top</a></li>
+      <li><a class="menu" href="about.html" onclick="document.getElementById('nav-sp').style.display='none'">about</a></li>
+      <li><a class="menu" href="works.html" onclick="document.getElementById('nav-sp').style.display='none'">works</a></li>
+      <li><a class="menu" href="contact.html" onclick="document.getElementByid('nav-sp').style.display='none'">contact</a></li>
+    </ul>
+  </nav>
+  <div id="sns">
+    <a href="https://x.com/luna16956777407">
+      <img src="images/twitter.jpg" alt="Twitterのリンク">
+    </a>
+    <a href="">
+      <!-- ↑まだ、インスタグラムのリンク未入力 -->
+      <img src="images/instagram.jpg" alt="instagramのリンク">
+    </a>
+  </div>
+</div>
+   </header>
+   <!-- works6ページ開始 -->
+   <section id="works1">
+    <div class="wrapper">
+     <h2 class="works1-title">IT会社のコーポレートサイト(架空)</h2>
+     <img src="images/corporate.jpg" alt="コーポレートサイトの画像" class="works1-image">
+     <dl class="works1page-summary">
+    <dt class="works-list">
+      概要
+    </dt>
+    <dd class="works-text">SAMURAI UNIVERSITYのwebサイト(架空)</dd>
+    <dt class="works-list">
+    "担当範囲
+    </dt>
+    <dd class="works-text">コーディング</dd>
+    <dt class="works-list">
+      レスポンシブ
+    </dt>
+    <dd class="works-text">スマートフォン/PC</dd>
+    <dt class="works-list">
+      制作期間
+    </dt>
+    <dd class="works-text">
+      ""
+      <!-- ↑制作期間まだ未入力。分かり次第入力する -->
+    </dd>
+    <dt class="works-list">
+      使用ツール
+    </dt>
+    <dd class="works-text">
+      wordpress
+      <!-- 使用ツールまだ未入力、分かり次第入力する -->
+    </dd>
+     </dl>
+
+    </div>
+   </section>
+   
